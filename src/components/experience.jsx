@@ -17,7 +17,7 @@ const experiences = [
         company: "Atyati Technologies",
         date: "July, 2020 - April, 2022",
         details: "Worked as a Full Stack Developer on a .NET-based net banking application for Yes Bank. Resolved 40+ critical bugs requiring strong expertise in both frontend and backend technologies. Actively contributed to the core development of application features and database reports.",
-        icon: <BugOff className="text-pink-500" />,
+        icon: <BugOff className="text-amber-400" />,
     },
     {
         side: "left",
@@ -25,7 +25,7 @@ const experiences = [
         company: "National Institute of Technology, Karnataka",
         date: "July, 2016 - April, 2020",
         details: "Gained a strong foundation in computer science principles, including data structures, algorithms, databases, operating systems, computer networks, and software engineering. Developed practical skills through projects and coursework in programming, web development and system design.",
-        icon: <GraduationCap className="text-rose-800" />,
+        icon: <GraduationCap className="text-amber-400" />,
     },
     {
         side: "right",
@@ -41,7 +41,7 @@ const experiences = [
         company: "Jawahar Navodaya Vidyalaya, Birbhum",
         date: "June, 2009 - April, 2014",
         details: "Completed secondary education under the CBSE curriculum with a strong academic foundation at JNV, emphasizing discipline and holistic development. Qualified in Dakshana examinations.",
-        icon: <School className="text-lime-400" />,
+        icon: <School className="text-amber-400" />,
     },
 ];
 
@@ -62,7 +62,7 @@ const ExperienceTree = () => {
                             <h2 className="text-3xl font-bold text-white pr-2">
                                 Experiences
                             </h2>
-                            <div className="w-45 h-1 bg-orange-500 mt-2 rounded ml-auto"></div>
+                            <div className="w-45 h-1 bg-teal-700 mt-2 rounded ml-auto"></div>
                         </div>
                     </div>
 
@@ -75,11 +75,11 @@ const ExperienceTree = () => {
                         </div>
                         {/* Arrow on Top of the Vertical Line */}
                         <div className="absolute top-68 md:top-58 left-1/2 transform -translate-x-1/2 z-10">
-                            <div className="w-0 h-0 border-l-16 border-r-16 border-b-16 border-l-transparent border-r-transparent border-b-orange-500" />
+                            <div className="w-0 h-0 border-l-16 border-r-16 border-b-16 border-l-transparent border-r-transparent border-b-teal-600" />
                         </div>
                         {/* Vertical Timeline Line */}
                         <div
-                            className="absolute md:top-60 left-1/2 transform -translate-x-1/2 w-1 bg-orange-500 z-0"
+                            className="absolute md:top-60 left-1/2 transform -translate-x-1/2 w-1 bg-teal-600 z-0"
                             style={{ height: 'calc(100% - 24rem)' }}
                         />
                     </div>
@@ -102,7 +102,7 @@ const ExperienceTree = () => {
                                     )}
 
                                     {/* Timeline Dot */}
-                                    <div className="w-5 h-5 rounded-full bg-cyan-500 border-4 border-white z-20 shadow-yellow-300 shadow-[0_0_10px_4px_rgba(59,130,246,0.7)]" />
+                                    <div className="w-5 h-5 rounded-full bg-teal-600 border-4 border-white z-20 shadow-yellow-300 shadow-[0_0_10px_4px_rgba(59,130,246,0.7)]" />
 
                                     {/* Right Side (Desktop) */}
                                     {!isLeft && (

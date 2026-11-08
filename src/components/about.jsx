@@ -12,7 +12,7 @@ const About = () => {
                         <h2 className="text-3xl font-bold px-2 text-gray-200">
                             About Me
                         </h2>
-                        <div className="w-39 h-1 bg-blue-600 mt-2 rounded"></div>
+                        <div className="w-39 h-1 bg-amber-800 mt-2 rounded"></div>
                     </div>
 
                     <div>

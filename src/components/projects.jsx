@@ -3,101 +3,101 @@ import { Github } from "lucide-react";
 import { FiGlobe } from "react-icons/fi";
 
 const projects = [
-    // {
-    //     id: 1,
-    //     title: "Personal Portfolio Website",
-    //     description: "Designed and developed a responsive personal website using modern web technologies to showcase Technical Skills, Experience, and Personal Projects. Implemented Routing and a Contact form integrated with Email Service.",
-    //     technologies: [
-    //         "React",
-    //         "Tailwind",
-    //         "EmailJS",
-    //         "HTML",
-    //         "CSS",
-    //         "JS"
-    //     ],
-    //     image: "/assets/personal-website.png",
-    //     visitLink: "https://www.chittaranjansaha.com/",
-    //     codeLink: "https://github.com/git-chittaranjan/personal-website",
-    // },
-    // {
-    //     id: 2,
-    //     title: "Certification Verification Page",
-    //     description: "Developed a web application for real-time certificate verification, enabling users to authenticate issued certificates via unique Certificate IDs or embedded QR codes. Built using Next.js and React, with dynamic PDF generation using pdf-lib and rendering through pdfjs-dist.",
-    //     technologies: [
-    //         "React",
-    //         "Tailwind",
-    //         "Router",
-    //         "pdf-lib",
-    //         "pdfjs-dist",
-    //         "ErrorBoundary"
-    //     ],
-    //     image: "/assets/certificate-verification.png",
-    //     visitLink: "https://projects.certificate-verification.chittaranjansaha.com/?id=EMLC-0325-ETCUYZW0I1",
-    //     codeLink: "https://github.com/git-chittaranjan/certificate-verification-app",
-    // },
-    // {
-    //     id: 3,
-    //     title: "Invoice PDF Generation",
-    //     description: "Built a React-based solution for generating invoice PDFs using the @react-pdf library. Designed dynamic, styled invoice templates with real-time data binding, enabling seamless PDF creation and download directly from the browser.",
-    //     technologies: [
-    //         "Next.js",
-    //         "Tailwind",
-    //         "react-pdf",
-    //         "react-pdf-table",
-    //         "Fetch API"
-    //     ],
-    //     image: "/assets/invoice.png",
-    //     visitLink: "#",
-    //     codeLink: "https://github.com/git-chittaranjan/invoice-pdf-generator",
-    // },
     {
-        id: 4,
-        title: "CRUD Application using MVC",
-        description: "Developed a web-based CRUD (Create, Read, Update, Delete) application using ASP.NET MVC and Entity Framework. Implemented layered architecture with proper separation of concerns, integrated SQL Server database interactions using EF Code First approach.",
-        technologies: [
-            ".NET Core MVC",
-            "Entity Framework",
-            "SQL Server",
-            "Bootstrap"
-        ],
-        image: "/assets/mvc.png",
-        visitLink: "#",
-        codeLink: "#",
-        enableVisit: false,
-        enableCode: false
-    },
-    {
-        id: 5,
-        title: "Online Shopping Cart Application",
-        description: "Developed a responsive online shopping cart application using React, incorporating React Router for seamless navigation, Context API for efficient state management across components, and Firebase for real-time database and authentication support.",
+        id: 1,
+        title: "Personal Portfolio Website",
+        description: "Designed and developed a responsive personal website using modern web technologies to showcase Technical Skills, Experience, and Personal Projects. Implemented Routing and a Contact form integrated with Email Service.",
         technologies: [
             "React",
-            "Firebase",
-            "react-router",
-            "Context API",
-            "API Integration"
+            "Tailwind",
+            "EmailJS",
+            "HTML",
+            "CSS",
+            "JS"
         ],
-        image: "/assets/shopping.png",
-        visitLink: "#",
-        codeLink: "#",
-        enableVisit: false,
-        enableCode: false
+        image: "/assets/projects/personal-website.png",
+        visitLink: "https://www.chittaranjansaha.com/",
+        codeLink: "https://github.com/git-chittaranjan/personal-website",
     },
     {
-        id: 6,
-        title: "Blogging Application - WordPress",
-        description: "An intuitive blogging application built with WordPress, offering seamless content management, customizable themes and responsive design, enabling to create and share engaging blogs effortlessly.",
+        id: 2,
+        title: "Certification Verification Page",
+        description: "Developed a web application for real-time certificate verification, enabling users to authenticate issued certificates via unique Certificate IDs or embedded QR codes. Built using Next.js and React, with dynamic PDF generation using pdf-lib and rendering through pdfjs-dist.",
         technologies: [
-            "WordPress",
-            "XAMPP Server",
-            "MySql",
+            "React",
+            "Tailwind",
+            "Router",
+            "pdf-lib",
+            "pdfjs-dist",
+            "ErrorBoundary"
         ],
-        image: "/assets/word-press.png",
-        visitLink: "",
-        codeLink: "",
-        enableVisit: false,
-        enableCode: false
+        image: "/assets/projects/certificate-verification.jpg",
+        visitLink: "https://projects.certificate-verification.chittaranjansaha.com/?id=EMLC-0325-ETCUYZW0I1",
+        codeLink: "https://github.com/git-chittaranjan/certificate-verification-app",
     },
+    {
+        id: 3,
+        title: "Invoice PDF Generation",
+        description: "Built a React-based solution for generating invoice PDFs using the @react-pdf library. Designed dynamic, styled invoice templates with real-time data binding, enabling seamless PDF creation and download directly from the browser.",
+        technologies: [
+            "Next.js",
+            "Tailwind",
+            "react-pdf",
+            "react-pdf-table",
+            "Fetch API"
+        ],
+        image: "/assets/projects/invoice-generator.jpg",
+        visitLink: "#",
+        codeLink: "https://github.com/git-chittaranjan/invoice-pdf-generator",
+    },
+    // {
+    //     id: 4,
+    //     title: "CRUD Application using MVC",
+    //     description: "Developed a web-based CRUD (Create, Read, Update, Delete) application using ASP.NET MVC and Entity Framework. Implemented layered architecture with proper separation of concerns, integrated SQL Server database interactions using EF Code First approach.",
+    //     technologies: [
+    //         ".NET Core MVC",
+    //         "Entity Framework",
+    //         "SQL Server",
+    //         "Bootstrap"
+    //     ],
+    //     image: "/assets/mvc.png",
+    //     visitLink: "#",
+    //     codeLink: "#",
+    //     enableVisit: false,
+    //     enableCode: false
+    // },
+    // {
+    //     id: 5,
+    //     title: "Online Shopping Cart Application",
+    //     description: "Developed a responsive online shopping cart application using React, incorporating React Router for seamless navigation, Context API for efficient state management across components, and Firebase for real-time database and authentication support.",
+    //     technologies: [
+    //         "React",
+    //         "Firebase",
+    //         "react-router",
+    //         "Context API",
+    //         "API Integration"
+    //     ],
+    //     image: "/assets/shopping.png",
+    //     visitLink: "#",
+    //     codeLink: "#",
+    //     enableVisit: false,
+    //     enableCode: false
+    // },
+    // {
+    //     id: 6,
+    //     title: "Blogging Application - WordPress",
+    //     description: "An intuitive blogging application built with WordPress, offering seamless content management, customizable themes and responsive design, enabling to create and share engaging blogs effortlessly.",
+    //     technologies: [
+    //         "WordPress",
+    //         "XAMPP Server",
+    //         "MySql",
+    //     ],
+    //     image: "/assets/word-press.png",
+    //     visitLink: "",
+    //     codeLink: "",
+    //     enableVisit: false,
+    //     enableCode: false
+    // },
 ];
 
 export default function ProjectGrid() {
@@ -109,23 +109,32 @@ export default function ProjectGrid() {
                         <h2 className="text-3xl font-bold text-white pl-2 lg:pl-0 lg:pr-2">
                             Some of My Work
                         </h2>
-                        <div className="w-67 h-1 bg-yellow-400 mt-2 rounded ml-0 lg:ml-auto"></div>
+                        <div className="w-67 h-1 bg-yellow-600 mt-2 rounded ml-0 lg:ml-auto"></div>
                     </div>
                 </div>
 
 
                 <div className="flex justify-center mt-4 pb-16">
-                    <div className="border-3 border-yellow-600 bg-yellow-50 rounded-lg p-6 max-w-4xl shadow-md">
-                        <p className="text-sm md:text-base text-gray-800 text-center leading-relaxed">
-                            🔐 Log in to explore the full project list, view source code, and access GitHub repositories.
-                        </p>
-                        <p className="text-sm md:text-base text-gray-500 text-center mt-2 leading-relaxed">
-                            The{" "}
-                            <span className="text-yellow-500 font-semibold">"Visit"</span>{" "}
-                            and{" "}
-                            <span className="text-yellow-500 font-semibold">"Code"</span>{" "}
-                            actions will be enabled upon successful login.
-                        </p>
+                    <div className="max-w-2xl w-full mx-auto">
+                        <motion.div
+                            initial={{ opacity: 0, y: 20 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ duration: 0.6, ease: 'easeOut' }}
+                            whileHover={{ scale: 1.03, boxShadow: '0px 10px 20px rgba(0,0,0,0.1)' }}
+                            className="bg-[#242e1c] shadow-md rounded-2xl p-6 border border-gray-600"
+                        >
+                            <p className="text-sm md:text-base text-gray-200 text-center leading-relaxed">
+                                Log in to explore the full project list, view source code, and access GitHub repositories.
+                            </p>
+
+                            <p className="text-sm md:text-base text-gray-400 text-center mt-2 leading-relaxed">
+                                The{" "}
+                                <span className="text-blue-400 font-semibold">"Visit"</span>{" "}
+                                and{" "}
+                                <span className="text-blue-400 font-semibold">"Code"</span>{" "}
+                                actions will be enabled upon successful login.
+                            </p>
+                        </motion.div>
                     </div>
                 </div>
 
