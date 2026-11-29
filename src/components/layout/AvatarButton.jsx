@@ -1,14 +1,12 @@
-
 import { useState, useEffect, useRef } from "react";
+import { profile } from "../../data/profile";
 
 const AvatarButton = () => {
     const [isCardOpen, setIsCardOpen] = useState(false);
     const cardRef = useRef(null);
     const buttonRef = useRef(null);
 
-    const toggleCard = () => {
-        setIsCardOpen(!isCardOpen);
-    };
+    const toggleCard = () => setIsCardOpen((prev) => !prev);
 
     // Close card when clicking outside
     useEffect(() => {
@@ -42,7 +40,7 @@ const AvatarButton = () => {
             >
                 <span className="relative inline-block">
                     <img
-                        src="/assets/profile_photo.png"
+                        src={profile.photo}
                         alt="Profile Photo"
                         className="w-10 h-10 rounded-full object-cover"
                     />
@@ -57,26 +55,24 @@ const AvatarButton = () => {
                 >
                     <div className="flex items-center space-x-4">
                         <img
-                            src="/assets/profile_photo.png"
+                            src={profile.photo}
                             alt="Profile"
                             className="w-14 h-14 rounded-full object-cover"
                         />
                         <div>
-                            <h4 className="text-sm font-semibold text-white">Chittaranjan Saha</h4>
-                            <p className="text-xs text-gray-400">Full Stack Developer</p>
+                            <h4 className="text-sm font-semibold text-white">{profile.name}</h4>
+                            <p className="text-xs text-gray-400">{profile.role}</p>
                         </div>
                     </div>
                     <div className="mt-4 text-sm text-gray-200">
-                        <p>Email: git.chittaranjan@gmail.com</p>
-                        <p className="pt-0.5">Phone: +91-62XXXXXX35</p>
+                        <p>Email: {profile.email}</p>
+                        <p className="pt-0.5">Phone: {profile.phone}</p>
 
                         <p className="mt-2 font-semibold">Key Skills :</p>
                         <ul className="list-disc list-inside ml-4">
-                            <li>.NET Core (MVC + Web API)</li>
-                            <li>React</li>
-                            <li>Java Script</li>
-                            <li>SQL Server</li>
-                            <li>Project Manager</li>
+                            {profile.topSkills.map((skill) => (
+                                <li key={skill}>{skill}</li>
+                            ))}
                         </ul>
                     </div>
                 </div>

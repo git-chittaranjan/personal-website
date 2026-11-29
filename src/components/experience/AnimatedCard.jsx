@@ -1,5 +1,4 @@
-import { motion, useInView } from "framer-motion";
-import { useRef, useMemo } from "react";
+import { motion } from "framer-motion";
 
 // Motion variants declared outside for performance
 const getVariants = (direction) => ({
@@ -16,25 +15,20 @@ const getVariants = (direction) => ({
     },
 });
 
-const AnimatedCard = ({ exp = {}, direction = "left" }) => {
-    const ref = useRef(null);
-    const isInView = useInView(ref, { once: true });
-
-    const variants = useMemo(() => getVariants(direction), [direction]);
-
+const AnimatedCard = ({ exp, direction = "left" }) => {
     return (
         <motion.div
-            ref={ref}
-            variants={variants}
+            variants={getVariants(direction)}
             initial="hidden"
-            animate={isInView ? "visible" : "hidden"}
-            whileHover={{
-                scale: 1.1
-            }}
+            whileInView="visible"
+            viewport={{ once: true }}
+            whileHover={{ scale: 1.1 }}
             className="w-full max-w-md p-4 rounded-lg border-4 shadow-md bg-[#191f14] border-cyan-800 transition-all duration-1000 hover:border-teal-600"
         >
             <div className="flex items-start space-x-4">
-                <div className="flex-shrink-0">{exp.icon}</div>
+                <div className="flex-shrink-0">
+                    <exp.icon className={exp.iconColor} />
+                </div>
                 <div>
                     <h3 className="text-xl font-semibold text-teal-600">{exp.title}</h3>
 

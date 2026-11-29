@@ -1,46 +1,44 @@
-import React, { useEffect, useState } from 'react';
-import Navbar from './components/navbar';
-import Footer from './components/footer';
-import Quotes from './components/quotes';
-import HomePage from './components/home-page';
-import About from './components/about';
-import GetInTouch from './components/contact';
-import SkillsSection from './components/skills';
-import ExperienceTree from './components/experience';
-import ProjectGrid from './components/projects';
+import Navbar from './components/layout/Navbar';
+import Footer from './components/layout/Footer';
+import Home from './components/home/Home';
+import Skills from './components/skills/Skills';
+import About from './components/about/About';
+import Experience from './components/experience/Experience';
+import Projects from './components/projects/Projects';
+import Contact from './components/contact/Contact';
+import Quote from './components/quote/Quote';
 
 function App() {
-
   return (
     <div className="flex flex-col min-h-screen bg-black">
       <Navbar />
 
       <main className="flex-grow container mx-auto p-6">
-        <section id='home'>
-          <HomePage />
+        <section id="home">
+          <Home />
         </section>
 
         <section id="skills">
-          <SkillsSection />
+          <Skills />
         </section>
 
-        <section id='about'>
+        <section id="about">
           <About />
         </section>
 
-        <section id='experience'>
-          <ExperienceTree />
+        <section id="experience">
+          <Experience />
         </section>
 
-        <section id='projects'>
-          <ProjectGrid />
+        <section id="projects">
+          <Projects />
         </section>
 
-        <section id='contact'>
-          <GetInTouch />
+        <section id="contact">
+          <Contact />
         </section>
 
-        <Quotes />
+        <Quote />
 
       </main>
 

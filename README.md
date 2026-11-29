@@ -1,14 +1,116 @@
-# React Web App with Tailwind CSS
+# Personal Portfolio Website
 
-This is a simple web application built with **React** and **Tailwind CSS**. It includes a navigation bar, footer with social media links, and a main body that displays:
+A responsive single-page portfolio built with **React 19**, **Vite** and **Tailwind CSS v4**. It showcases skills, experience and personal projects, with smooth animations and a email contact form.
+
+**Live site:** <https://www.chittaranjansaha.com/>
 
 ## Features
 
-- Responsive design for all screen sizes
-- Interactive project portfolio
-- About section with Bio and Skills
-- Resume/CV download
-- Contact form integration with EmailJS
+- **Responsive design** for mobile, tablet and desktop
+- **Animated home section** with a typewriter name effect and a project image slider
+- **Skills, About and Experience** sections driven by plain data files
+- **Project portfolio** with live demo and source code links
+- **Resume download** button
+- **Contact form** that sends email through [EmailJS](https://www.emailjs.com/), with toast notifications
+- Smooth animations powered by **Framer Motion**
+
+## Tech Stack
+
+| Category   | Tools                                        |
+| ---------- | -------------------------------------------- |
+| Framework  | React 19, Vite 6                             |
+| Styling    | Tailwind CSS 4 (`@tailwindcss/vite`)         |
+| Animation  | Framer Motion                                |
+| Icons      | lucide-react, react-icons                    |
+| Email      | @emailjs/browser                             |
+| UI feedback| react-toastify                               |
+| Linting    | ESLint 9 (react-hooks, react-refresh plugins)|
+
+## Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) 18 or later
+- npm
+
+### Installation
+
+```bash
+npm install
+npm run dev
+```
+
+The dev server starts at <http://localhost:5173>.
+
+### Scripts
+
+| Command           | Description                         |
+| ----------------- | ----------------------------------- |
+| `npm run dev`     | Start the Vite dev server           |
+| `npm run build`   | Build for production into `dist/`   |
+| `npm run preview` | Preview the production build        |
+| `npm run lint`    | Run ESLint across the project       |
+
+## Project Structure
+
+```text
+my-app/
+├── public/
+│   └── assets/                 # Images, banners, project screenshots, resume.pdf
+├── src/
+│   ├── components/
+│   │   ├── layout/             # Navbar, AvatarButton, Footer
+│   │   ├── home/               # Home, ImageSlider, SkillsMarquee, ResumeDownloadButton
+│   │   ├── skills/             # Skills
+│   │   ├── about/              # About, AboutCard
+│   │   ├── experience/         # Experience, AnimatedCard
+│   │   ├── projects/           # Projects
+│   │   ├── contact/            # Contact
+│   │   ├── quote/              # Quote
+│   │   └── shared/             # Components used by more than one section (InfoCard)
+│   ├── config/
+│   │   └── emailjs.js          # EmailJS service, template and public key
+│   ├── data/                   # Content: home, about, skills, experiences, projects, links
+│   ├── hooks/
+│   │   └── useTypewriter.js    # Typing/deleting text animation hook
+│   ├── App.jsx                 # Page layout and section order
+│   ├── main.jsx                # App entry point
+│   └── index.css               # Tailwind import and global styles
+├── index.html
+├── vite.config.js
+└── eslint.config.js
+```
+
+## Updating Content
+
+All site content lives in [`src/data/`](src/data/), so most updates need no component changes:
+
+| File                | What it controls                                   |
+| ------------------- | -------------------------------------------------- |
+| `profile.js`        | Name, role, email, phone, photo, avatar key skills |
+| `home.js`           | Home slider images, tech badges, key skills        |
+| `about.js`          | About section text                                 |
+| `skills.js`         | Skills section                                     |
+| `experiences.js`    | Work experience timeline                           |
+| `projects.js`       | Project cards (title, description, tech, links)    |
+| `socialLinks.js`    | Social media links in the footer                   |
+| `navigation.js`     | Navbar links and Login URL                         |
+
+To replace the resume, overwrite `public/assets/resume.pdf`.
+
+## Contact Form (EmailJS)
+
+The contact form uses EmailJS. Set your own IDs in [`src/config/emailjs.js`](src/config/emailjs.js):
+
+```js
+export const EMAILJS_SERVICE_ID = 'your_service_id';
+export const EMAILJS_TEMPLATE_ID = 'your_template_id';
+export const EMAILJS_PUBLIC_KEY = 'your_public_key';
+```
+
+## Deployment
+
+Run `npm run build` and deploy the generated `dist/` folder to any static host, such as Vercel, Netlify or Azure Static Web Apps.
 
 ## Reference Website
 
@@ -21,63 +123,3 @@ This is a simple web application built with **React** and **Tailwind CSS**. It i
 
 Website background - bg-[#191f14]
 Animated card background - bg-[#242e1c]
-
-## Home page animation code - Square Image
-
-{/*Left: Animated Image Section*/ }
-<article className="relative w-full h-[400px] md:h-[500px] flex items-center justify-center overflow-hidden">
-    <motion.div
-        className="absolute inset-0 z-0"
-        initial={{ backgroundPositionX: '10%', scale: 0.95 }}
-        animate={{ backgroundPositionX: '90%', scale: 1.05 }}
-        whileHover={{ scale: 1.1 }}
-        transition={{
-            backgroundPositionX: { duration: 10, repeat: Infinity, ease: 'linear' },
-            scale: { duration: 0.5, ease: 'easeInOut' },
-        }}
-        style={{
-            backgroundImage: "url('/assets/home.png')",
-            backgroundSize: 'cover',
-            backgroundRepeat: 'repeat-x',
-        }}
-    />
-
-    <div className="relative z-10 w-full sm:w-[90%] md:w-[85%] aspect-[16/9] rounded-xl overflow-hidden border-2 border-red-600">
-        <img
-            src="/assets/landscape.png"
-            alt="Foreground"
-            className="w-full h-full object-cover"
-        />
-    </div>
-</article>
-
-
-
-
-
-## Home page animation code - Circular Image
-
-<div className="relative w-full min-h-[40vh] md:min-h-[60vh] lg:min-h-[80vh] overflow-hidden">
-  {/* Background GIF */}
-  <div className="absolute inset-0 z-10">
-    <img
-      src="/assets/home.gif"
-      alt="Background"
-      className="w-full h-full object-cover"
-    />
-  </div>
-
-  {/* Foreground Image */}
-  <div className="relative z-20 flex justify-center items-center h-full">
-    <div className="group transition duration-300 ease-in-out transform hover:scale-120">
-      <img
-        src="/assets/landscape.png"
-        alt="My Image"
-        className="w-50 h-50 sm:w-65 sm:h-65 md:w-75 md:h-75 lg:w-80 lg:h-80 rounded-full border-4 border-yellow-400 shadow-lg group-hover:ring-4 group-hover:ring-cyan-600 transition-all duration-300"
-      />
-    </div>
-  </div>
-
-  {/* Optional overlay for better contrast */}
-  <div className="absolute inset-0 bg-black bg-opacity-30 z-5" />
-</div>;

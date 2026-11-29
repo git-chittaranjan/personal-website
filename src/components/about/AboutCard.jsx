@@ -1,18 +1,8 @@
-import React from 'react';
 import { motion } from 'framer-motion';
+import { aboutInfo } from '../../data/about';
+import { profile } from '../../data/profile';
 
 const AboutCard = () => {
-    const info = [
-        { label: 'Primary Skills', value: 'ASP.NET Core, SQL Server, React' },
-        { label: 'Domain Expertise', value: 'Banking Technologies, Marketing Technologies' },
-        { label: 'Key Responsibilities', value: 'Solution Design, Application Ownership' },
-        { label: 'Current Organization', value: 'ICICI Bank, Hyderabad, India' },
-        { label: 'Graduation', value: 'National Institute of Technology, Karnataka' },
-        { label: 'Certifications', value: 'Full Stack Developer, Scrum Master, AEP' },
-        { label: 'Strengths', value: 'Problem solving, Ownership Mindset, Attention to Detail' },
-        // { label: 'Experience', value: '5 Years' },
-    ];
-
     return (
         <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
@@ -31,12 +21,12 @@ const AboutCard = () => {
                 <div className="relative z-10 flex flex-col">
                     <div className="flex flex-col px-4 pb-6 overflow-x-auto whitespace-nowrap">
                         <div className="text-center mb-4">
-                            <p className="text-[16px] font-bold text-white pt-3">Chittaranjan Saha</p>
+                            <p className="text-[16px] font-bold text-white pt-3">{profile.name}</p>
                             <p className="text-[12px] font-semibold text-gray-300 pt-2">.NET Full Stack Developer with React</p>
                             <p className="text-[12px] font-semibold text-gray-300">5 Years of Experience</p>
                         </div>
 
-                        {info.map(({ label, value }) => (
+                        {aboutInfo.map(({ label, value }) => (
                             <div key={label} className="flex flex-row text-sm text-gray-300 py-1 px-2">
                                 <span className="font-bold pr-2">{label}:</span>
                                 <span>{value}</span>

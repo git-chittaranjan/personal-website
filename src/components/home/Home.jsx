@@ -1,15 +1,15 @@
+import ResumeDownloadButton from "./ResumeDownloadButton";
+import ImageSlider from "./ImageSlider";
+import { keySkills } from "../../data/home";
 
-import DownloadPDFButton from "./resume-download";
-import HomeImage from "./home-image";
-
-const HomePage = () => {
+const Home = () => {
     return (
-        <div className="bg-black pt-20">
+        <div className="bg-black pt-10">
             <div className="min-h-[85vh] flex items-center justify-center">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-8xl w-full">
 
                     {/* Home Page Left: Animated Image Section */}
-                    <HomeImage />
+                    <ImageSlider />
 
 
                     {/* Right: Text Content Section */}
@@ -25,27 +25,21 @@ const HomePage = () => {
                         <div>
                             <h2 className="font-semibold mb-2">Key Skills:</h2>
                             <ul className="text-sm list-disc list-inside space-y-1">
-                                <li><strong>Backend:</strong> C#, ASP.NET Core MVC, Web API, Entity Framework, ADO.NET</li>
-                                <li><strong>Frontend:</strong> React, JavaScript, Tailwind, Ajax, jQuery, HTML5, CSS3, WordPress</li>
-                                <li><strong>Database:</strong> Microsoft SQL Server, PostgreSQL</li>
-                                <li><strong>DevOps & Cloud:</strong> Git, GitHub, Vercel, Azure App Service, Azure Application Insights</li>
-                                <li><strong>Architecture:</strong> RESTful APIs, MVC, Clean Architecture</li>
-                                <li><strong>Methodologies:</strong> Agile (Scrum), SOLID principles, Design Patterns</li>
-                                <li><strong>Tools:</strong> VS Code, VS 2022, SSMS, SSRS, DBeaver, Postman, Chrome DevTools</li>
-                                <li><strong>Architecture & Practices:</strong> RESTful APIs, Clean Architecture, SOLID Principles</li>
-                                <li><strong>Soft Skills:</strong> Team Leadership, Agile (Scrum), Debugging, Problem Solving</li>
+                                {keySkills.map((skill) => (
+                                    <li key={skill.label}><strong>{skill.label}:</strong> {skill.value}</li>
+                                ))}
                             </ul>
                         </div>
 
                         <div className="flex items-center justify-center pt-14">
-                            <DownloadPDFButton />
+                            <ResumeDownloadButton />
                         </div>
                     </article>
 
                 </div>
             </div>
-        </div >
+        </div>
     );
 };
 
-export default HomePage;
+export default Home;
