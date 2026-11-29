@@ -4,7 +4,7 @@ import { keySkills } from "../../data/home";
 
 const Home = () => {
     return (
-        <div className="bg-black pt-20 md:pt-15">
+        <div className="bg-black pt-15">
             <div className="min-h-[85vh] flex items-center justify-center">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-8xl w-full">
 
