@@ -22,7 +22,7 @@ const ImageSlider = () => {
     }, []);
 
     return (
-        <div className="relative w-full h-[400px] md:h-[600px] lg:h-[700px] overflow-hidden pt-8 md:pt-12 lg:pt-24 lg:pr-12">
+        <div className="relative w-full h-[300px] md:h-[600px] lg:h-[700px] overflow-hidden pt-8 md:pt-12 lg:pt-24 lg:pr-12">
 
             {/* Slider Container */}
             <div className="relative w-full h-[50%] mt-4 rounded-2xl overflow-hidden shadow-xl border-2 border-gray-300">
